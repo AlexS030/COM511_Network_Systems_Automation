@@ -19,4 +19,4 @@ In this session I learned
 
 ## Summary of learning
 *What did you learn through these exercises*
-<img width="200" height="119" alt="image" src="https://github.com/user-attachments/assets/f7c847a4-9ca2-4e5f-91a7-445132b98ecc" />
+
