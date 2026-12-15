@@ -3,13 +3,13 @@
 # Session 1
 
 ## Topics covered
-*What topics were covered in this session*
+Vagrant Networking and Provisioning via Virtual Box
 
 
 
 ## Personal Notes and research following this session
 *Which class sessions and personal research refers to technology in this proposal. Link to examples.*
-
+In this session I learned
 
 
 ## Exercises and results
@@ -19,3 +19,4 @@
 
 ## Summary of learning
 *What did you learn through these exercises*
+<img width="200" height="119" alt="image" src="https://github.com/user-attachments/assets/f7c847a4-9ca2-4e5f-91a7-445132b98ecc" />
