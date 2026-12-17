@@ -3,12 +3,7 @@
 # Session 3
 
 ## Topics covered
-*What topics were covered in this session*
-
-
-
-## Personal Notes and research following this session
-*Which class sessions and personal research refers to technology in this proposal. Link to examples.*
+Configuring DNS and DHCP
 
 
 
@@ -18,4 +13,5 @@
 
 
 ## Summary of learning
-*What did you learn through these exercises*
+
+In this session I learned more about DHCP servers and DNS, as well as how they operate. Previously I did have a vague idea on how DHCP operates but from this session I gained more in-depth knowledge such as the DORA protocol (Discover, Offer, Request, Acknowledge) and also how DHCP spoofing attacks work. In terms of the 
