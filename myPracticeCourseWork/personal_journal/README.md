@@ -6,11 +6,11 @@
 |      |      |
 |:---- |:---- |
 | Course and Year | COM511 Network Systems Automation 2026 | 
-| Student Name | |
-| Student Number | |
-| Student Email | |
-| Github Account Username | |
-| Github Submission Repository URL | |
+| Student Name |Alexandre Singh|
+| Student Number |Q103002068 |
+| Student Email |0singa68@solent.ac.uk |
+| Github Account Username |ALEXS030 |
+| Github Submission Repository URL |https://github.com/AlexS030/COM511_Network_Systems_Automation |
 
 ## Introduction
 
