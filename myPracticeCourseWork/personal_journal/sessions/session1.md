@@ -2,12 +2,11 @@
 
 # Session 1
 
-## Topics covered
+## Topic
 Vagrant Networking and Provisioning via Virtual Box
 
 
-## Exercises and results
-*What exercises did you complete. What results. Screen shots and notes*
+In this session I learned about vagrant provisioning (Using vagrant in windows with virtual box) and how it allows for developers to create and manager virtual development environments easily. I learned how to build a vagrant machine and learn multiple commands to help me configure and navigate within the vagrant boxes. 
 
 I managed to build my first ever vagrant machine and learnt various commands on how to navigate around it, stop it etc. In this specific class session I initiated a vagrant project using a pre-defined rocky Linux box (Rocky 9.6) but I also tested with ubuntu 22.04 as well.
 <img width="800" height="682" alt="image" src="https://github.com/user-attachments/assets/9167e96a-d19b-425c-8033-fda2f597502b" />
@@ -20,8 +19,5 @@ In this screenshot I have successfully launched a vagrant project with Rocky 9.6
 Figure 2.
 Here I am using the ubuntu 22.04 box and was able to successfully install and get Apache running via the SSH terminal. 
 
-
-## Summary of learning
-*What did you learn through these exercises*
 
 In this session I learned about vagrant provisioning (Using vagrant in windows with virtual box) and how it allows for developers to create and manager virtual development environments easily. I learned how to build a vagrant machine and learn multiple commands to help me configure and navigate within the vagrant boxes. 
