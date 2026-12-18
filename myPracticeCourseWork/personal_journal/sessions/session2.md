@@ -2,12 +2,9 @@
 
 # Session 2
 
-## Topics covered
+## Topic
 Provisioning mutltiple machines via Ansible
 
-
-## Exercises and results
-*What exercises did you complete. What results. Screen shots and notes*
 In this session, I ran multiple machines with shared user keys as opposed to a single box in the previous vagrant exercise. 
 
 <img width="526" height="167" alt="image" src="https://github.com/user-attachments/assets/9c77bdc8-0fc0-46e0-af24-01b2b3f06e43" />
